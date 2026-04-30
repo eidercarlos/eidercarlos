@@ -8,7 +8,7 @@
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
 <li>🧐 Learning about the creation of autonomous agents, integration of AI with front-end and back-end applications in JavaScript/TypeScript, implementation of MCP (Model Context Protocol), RAGs, model fine-tuning, and the development of product-oriented intelligent systems</li>
-<li>💬 Ping me about <strong>Angular 2+, PHP, ASP.NET/MVC and C#</strong>.</li>
+<li>💬 Ping me about <strong>Angular 2+, PHP, TypeScript, ASP.NET/MVC and C#</strong>.</li>
 <li>📙 Check out my <a href="https://drive.google.com/file/d/1tPGfvtSgKEqX_cvL_nt-_jlLYcd9YZTD/view?usp=sharing">resume</a>.
 </ul>
 &nbsp;
@@ -19,16 +19,16 @@
     <img src="icons/php-svgrepo-com.svg" alt="PHP" width="50" height="50" />
 </a>
 <a href="https://laravel.com/" rel="nofollow"> 
-    <img src="icons/laravel-logo-svgrepo-com.svg" alt="laravel" width="50" height="50">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="50" height="50">
 </a>
 <a href="https://cakephp.org/" rel="nofollow"> 
-    <img src="icons/cakephp-svgrepo-com.svg" alt="cakephp" width="50" height="50">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cakephp/cakephp-original.svg" alt="cakephp" width="50" height="50">
 </a>
 <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" rel="nofollow"> 
-    <img src="icons/csharp-svgrepo-com.svg" alt="csharp" width="50" height="50">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="50" height="50">
 </a>
 <a href="https://angular.io/" rel="nofollow">
-    <img  src="icons/angular-svgrepo-com.svg" alt="Angular2+" width="50" height="50" />
+    <img src="icons/angular-svgrepo-com.svg" alt="Angular2+" width="50" height="50" />
 </a>
 <a href="https://www.typescriptlang.org/" rel="nofollow">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="50" height="50" />
