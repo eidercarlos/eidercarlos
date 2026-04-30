@@ -7,9 +7,9 @@
 </p>
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
-<li>🧐 Learning about <strong>Microfrontend</strong> and <strong>Reactive State Management</strong>.</li>
+<li>🧐 Learning about the creation of autonomous agents, integration of AI with front-end and back-end applications in JavaScript/TypeScript, implementation of MCP (Model Context Protocol), RAGs, model fine-tuning, and the development of product-oriented intelligent systems</li>
 <li>💬 Ping me about <strong>Angular 2+, PHP, ASP.NET/MVC and C#</strong>.</li>
-<li>📙 Check out my <a href="https://docs.google.com/document/d/1gJ97rpp1FhcIj5kTwS02VVv2OBuSyvpE4uGOVC_RHhY/edit?usp=sharing">resume</a>.
+<li>📙 Check out my <a href="https://drive.google.com/file/d/1tPGfvtSgKEqX_cvL_nt-_jlLYcd9YZTD/view?usp=sharing">resume</a>.
 </ul>
 &nbsp;
 
