@@ -18,8 +18,8 @@
   },
   "homepage": "https://github.com/eidercarlos/eidercarlos#readme",
   "dependencies": {
-    "axios": "^0.21.1",
-    "markdown-it": "^11.0.0",
+    "axios": "^0.28.1",
+    "markdown-it": "~14.2.0",
     "markdown-it-emoji": "^1.4.0"
   }
 }
